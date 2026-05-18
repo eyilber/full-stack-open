@@ -16,7 +16,7 @@ deactivate server
 browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/spa.js
 activate server
 server-->>browser: files js
-deactivate serverS
+deactivate server
 browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/data.json
 activate server
 server-->>browser: [{content: "up", date: "2026-05-16T19:59:55.855Z"},…]
